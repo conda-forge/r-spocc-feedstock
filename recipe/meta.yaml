@@ -3,7 +3,7 @@
 
 package:
   name: r-spocc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2d136f50a566865ae05ee49d63606e046f06caa2b55725ca8424901d49a36d99
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
